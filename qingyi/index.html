@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfaff">
+  <meta name="description" content="轻译是一款原生 macOS 菜单栏工具。选中文字，就地对照译文、润色中文，或执行自定义 AI 动作。">
+  <title>轻译 Qingyi · Mac 划词翻译与中文润色</title>
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#main" aria-label="轻译首页">
+        <img src="assets/app-icon.png" alt="" width="42" height="42">
+        <span>轻译</span><span class="wordmark" lang="en">Qingyi</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#features">功能介绍</a>
+        <a href="#guide">使用指南</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="platform">macOS 菜单栏应用</p>
+        <h1 id="hero-title">选中文字，<br><span>就地翻译。</span></h1>
+        <p class="lede">读外文时，对照几种译法。写中文时，选中草稿即可润色，也能用自己的 AI 动作整理要点。</p>
+        <a class="primary" href="#features">浏览功能</a>
+        <p class="compatibility" lang="en">Apple Silicon <span aria-hidden="true">·</span> macOS 14+</p>
+      </div>
+      <figure class="hero-stage" aria-label="划词翻译示例">
+        <div class="source-sample">
+          <p lang="en"><mark>Small steps make complex things easier to understand.</mark></p>
+        </div>
+        <img class="translation-shot" src="assets/sentence.png" width="720" height="960" fetchpriority="high" alt="轻译浮窗并列展示有道、谷歌和 AI 的三种译法，每条译文均可单独复制。">
+      </figure>
+    </section>
+    <section id="features" class="feature-band" aria-labelledby="feature-title">
+      <div class="wrap">
+        <h2 id="feature-title">润色与 AI 动作</h2>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-image polish-stage">
+              <img src="assets/polishing.png" width="720" height="452" loading="lazy" alt="中文润色浮窗将手册上线安排整理成一段通知，可直接复制。">
+            </div>
+            <div class="feature-copy">
+              <h3>让中文草稿读起来更顺</h3>
+              <p>选中一段中文，点「润」。轻译按默认提示词调整措辞和标点，保留原意、语气和段落。读过结果，点一下即可复制。</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-image actions-stage">
+              <div class="action-pair">
+                <img class="toolbar-shot" src="assets/ai-action-popup.png" width="530" height="64" loading="lazy" alt="划词动作栏中有翻译、总结、解释和智能提取四个入口。">
+                <img class="summary-shot" src="assets/result-actions.png" width="720" height="452" loading="lazy" alt="内容总结浮窗展示同一段安排的要点，底部可以切换到会议纪要或智能提取。">
+              </div>
+            </div>
+            <div class="feature-copy">
+              <h3>把常用提示词做成动作</h3>
+              <p>在「设置 → AI 动作」保存自己的提示词。选中一段会议记录，先总结讨论，再切换动作提取待办，每次都从原文开始。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap guide" id="guide" aria-labelledby="guide-title">
+      <div>
+        <h2 id="guide-title">使用指南</h2>
+        <p class="guide-intro">从菜单栏的「译」打开设置。</p>
+      </div>
+      <div class="guide-items">
+        <details open>
+          <summary>怎样开始划词翻译？</summary>
+          <p>在「设置 → 划词」里用内置例句试一试，再按提示授予辅助功能权限。在支持划词的应用里选中外文，移入或点击「译」，就能看到已启用服务的译文。</p>
+        </details>
+        <details>
+          <summary>怎样启用润色和自定义动作？</summary>
+          <p>在「设置 → AI 服务」连接自己的 ChatGPT 账号或添加自定义 API，选好模型。选中中文可使用「润」。在「AI 动作」中新建动作后，划词时按一下 <kbd>⌥ Option</kbd> 即可展开动作栏。</p>
+        </details>
+        <details>
+          <summary>图片里选不中的文字也能翻译吗？</summary>
+          <p>授予屏幕录制权限后，按默认快捷键 <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>S</kbd>，松开再框选文字。轻译在 Mac 上识字，随后将识别出的外文交给翻译服务。</p>
+        </details>
+        <details>
+          <summary>选中的文字会发给谁？</summary>
+          <p>划词检测在 Mac 上完成。触发翻译后，原文会发给已启用的翻译服务。润色和自定义动作会把选区及提示词发给该动作所选的 AI。账号凭据和 API 密钥保存在 macOS 钥匙串中。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>轻译 <span lang="en">Qingyi</span></span><a href="#main">回到顶部</a></div></footer>
+</body>
+</html>
