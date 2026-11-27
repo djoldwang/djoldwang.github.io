@@ -10,9 +10,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbfaff">
-  <meta name="description" content="下载轻译 Qingyi，在 Mac 上划词翻译、查询英文单词、识别截图或润色中文。适用于 Apple Silicon 和 macOS 14 及更高版本。">
+  <meta name="description" content="轻译是轻量的 macOS 原生 AI 工具。划词即可翻译外文、润色中文，还能从模板添加总结、解释等 AI 动作，或把自己的提示词存成划词动作。">
   <link rel="canonical" href="https://djoldwang.github.io/qingyi/">
-  <title>轻译 Qingyi · Mac 划词翻译与中文润色</title>
+  <title>轻译 Qingyi · macOS 划词 AI 工具，翻译与润色</title>
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -34,50 +34,25 @@
   <main id="main">
     <section class="wrap hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="platform">macOS 菜单栏应用</p>
-        <h1 id="hero-title">选中文字，<br><span>就地翻译。</span></h1>
-        <p class="lede">读外文时，对照几种译法。写中文时，选中草稿即可润色，也能用自己的 AI 动作整理要点。</p>
+        <p class="platform">轻量的 macOS 原生 AI 工具</p>
+        <h1 id="hero-title">划词，让 AI <br><span>翻译、润色</span></h1>
+        <p class="lede">读外文时，选中一句话就能翻译。写中文时，选中一段草稿就能润色。想让 AI 总结长文、解释术语？从模板添加动作，或把自己的提示词存成动作，下次划词就能用。</p>
         <div class="hero-links">
           <a class="primary" href="https://github.com/djoldwang/qingyi/releases/download/v1.0.4/qingyi-1.0.4-macOS-arm64.dmg">下载轻译 1.0.4</a>
           <a class="text-link" href="https://github.com/djoldwang/qingyi">GitHub 源码</a>
         </div>
         <p class="compatibility" lang="en">DMG <span aria-hidden="true">·</span> Apple Silicon <span aria-hidden="true">·</span> macOS 14+</p>
       </div>
-      <figure class="hero-stage" aria-label="划词翻译示例">
+      <figure class="hero-stage" aria-label="在外文选区旁选择 AI 动作的示例">
         <div class="source-sample">
           <p lang="en"><mark>Small steps make complex things easier to understand.</mark></p>
+          <img class="toolbar-shot" src="assets/ai-action-popup.png" width="530" height="64" fetchpriority="high" alt="划词动作栏中可以选择翻译、总结、解释或智能提取。">
         </div>
-        <img class="translation-shot" src="assets/sentence.png" width="720" height="960" fetchpriority="high" alt="轻译浮窗并列展示有道、谷歌和 AI 的三种译法，每条译文均可单独复制。">
       </figure>
     </section>
-    <section id="features" class="reading-band" aria-labelledby="reading-title">
-      <div class="wrap reading-layout">
-        <div>
-          <h2 id="reading-title">读外文，随手查</h2>
-          <dl class="reading-uses">
-            <dt>对照一句话的几种译法</dt>
-            <dd>选中外文，点「译」。有道、谷歌的结果会陆续出现在同一浮窗，可单独复制或重试。连接 AI 后还可对照它的译文。</dd>
-            <dt>查一个英文单词</dt>
-            <dd>选中 <i lang="en">resilience</i> 这样的单词，就能查看服务返回的音标、词性和中文释义。</dd>
-            <dt>翻译图片里的字</dt>
-            <dd>按 <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>S</kbd>，松开后框选图片。轻译在 Mac 上识字，再将识别出的外文交给翻译服务。</dd>
-          </dl>
-        </div>
-        <div class="reading-gallery">
-          <figure>
-            <a href="assets/dictionary.png" aria-label="查看英文查词原图"><img src="assets/dictionary.png" width="720" height="708" loading="lazy" alt="深色浮窗中列出 resilience 的音标、词性和中文释义。"></a>
-            <figcaption>英文查词</figcaption>
-          </figure>
-          <figure>
-            <a href="assets/ocr.png" aria-label="查看截图翻译原图"><img src="assets/ocr.png" width="920" height="944" loading="lazy" alt="上方为英文原图，下方浮窗给出有道和谷歌的译文。"></a>
-            <figcaption>截图翻译</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-    <section class="feature-band" aria-labelledby="feature-title">
+    <section id="features" class="feature-band" aria-labelledby="feature-title">
       <div class="wrap">
-        <h2 id="feature-title">润色与 AI 动作</h2>
+        <h2 id="feature-title">中文润色与自定义 AI 动作</h2>
         <div class="feature-grid">
           <article class="feature-card">
             <div class="feature-image polish-stage">
@@ -90,15 +65,34 @@
           </article>
           <article class="feature-card">
             <div class="feature-image actions-stage">
-              <div class="action-pair">
-                <img class="toolbar-shot" src="assets/ai-action-popup.png" width="530" height="64" loading="lazy" alt="划词动作栏中有翻译、总结、解释和智能提取四个入口。">
-                <img class="summary-shot" src="assets/result-actions.png" width="720" height="452" loading="lazy" alt="内容总结浮窗展示同一段安排的要点，底部可以切换到会议纪要或智能提取。">
-              </div>
+              <img src="assets/result-actions.png" width="720" height="452" loading="lazy" alt="内容总结浮窗列出手册上线日期和两位同事的分工，底部可以切换到会议纪要或智能提取。">
             </div>
             <div class="feature-copy">
               <h3>把常用提示词做成动作</h3>
-              <p>在「设置 → AI 动作」保存自己的提示词。选中一段会议记录，先总结讨论，再切换动作提取待办，每次都从原文开始。</p>
+              <p>把「列出待办事项、负责人和截止时间」存成一个动作。下次选中会议记录，点一下就能提取待办，也可以切换到「总结」查看讨论要点。</p>
             </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="reading-band" aria-labelledby="reading-title">
+      <div class="wrap">
+        <h2 id="reading-title">外文翻译与查词</h2>
+        <div class="reading-gallery">
+          <article>
+            <h3>对照几种译法</h3>
+            <p>选中外文，点「译」即可对照有道和谷歌的译文。连接 AI 并启用 AI 翻译后，还能看到所选模型的译法。</p>
+            <a href="assets/sentence.png" aria-label="查看多种译文对照原图"><img src="assets/sentence.png" width="720" height="960" loading="lazy" alt="浮窗并列展示有道、谷歌和 AI 的三种译法，每条译文均可单独复制。"></a>
+          </article>
+          <article>
+            <h3>查一个英文单词</h3>
+            <p>读到 <i lang="en">resilience</i> 这样的生词，选中后点「译」，即可查看服务返回的音标、词性和中文释义。</p>
+            <a href="assets/dictionary.png" aria-label="查看英文查词原图"><img src="assets/dictionary.png" width="720" height="708" loading="lazy" alt="深色浮窗中列出 resilience 的音标、词性和中文释义。"></a>
+          </article>
+          <article>
+            <h3>翻译图片里的字</h3>
+            <p>按 <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>S</kbd>，松开后框选图片。轻译在 Mac 上识字，再将识别出的外文交给翻译服务。</p>
+            <a href="assets/ocr.png" aria-label="查看截图翻译原图"><img src="assets/ocr.png" width="920" height="944" loading="lazy" alt="上方为英文原图，下方浮窗给出有道和谷歌的译文。"></a>
           </article>
         </div>
       </div>
@@ -138,8 +132,12 @@
           <p>在「设置 → 划词」里用内置例句试一试，再按提示授予辅助功能权限。在支持划词的应用里选中外文，移入或点击「译」，就能看到已启用服务的译文。</p>
         </details>
         <details>
-          <summary>怎样启用润色和自定义动作？</summary>
-          <p>在「设置 → AI 服务」连接自己的 ChatGPT 账号或添加自定义 API，选好模型。调用使用你所选服务的额度。选中中文可使用「润」。在「AI 动作」中新建动作后，划词时按一下 <kbd>⌥ Option</kbd> 即可展开动作栏。</p>
+          <summary>怎样连接 AI，用它润色中文？</summary>
+          <p>打开「设置 → AI 服务」，连接自己的 ChatGPT 账号或添加自定义 API，再选好模型。选中一段中文，点「润」即可查看结果。AI 调用使用你所选服务的额度。</p>
+        </details>
+        <details>
+          <summary>怎样添加「总结」「解释」或自己的划词动作？</summary>
+          <p>连接 AI 服务后，打开「设置 → AI 动作」，点「新建 AI 动作」。选「总结」或「解释」填入模板，也可以自己填写名称和提示词，点「创建」保存。下次选中文字，在默认的「简洁按钮」模式下按一下 <kbd>⌥ Option</kbd>，就能从动作栏选择已添加的动作。想在划词时直接看到动作栏，可在「设置 → 划词」选择「直接显示动作栏」。</p>
         </details>
         <details>
           <summary>怎样翻译剪贴板，或读取鼠标下的一段文字？</summary>
