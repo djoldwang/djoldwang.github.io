@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N44J8PBB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfaff">
+  <meta name="description" content="浏览轻译的 10 个划词 AI 动作，查看每个动作能做什么，一键复制翻译、润色、总结、提取待办等提示词。">
+  <link rel="canonical" href="https://djoldwang.github.io/qingyi/inspiration/">
+  <title>AI 动作灵感库 · 轻译 Qingyi</title>
+  <link rel="icon" type="image/png" href="../assets/app-icon.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="studio.css">
+  <script src="studio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html" aria-label="轻译首页">
+        <img src="../assets/app-icon.png" alt="" width="42" height="42">
+        <span>轻译</span><span class="wordmark" lang="en">Qingyi</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../index.html#features">功能</a>
+        <a href="index.html" aria-current="page">灵感库</a>
+        <a href="../index.html#download" aria-label="下载安装">下载<span class="nav-extra">安装</span></a>
+        <a href="../index.html#guide" aria-label="使用指南"><span class="nav-extra">使用</span>指南</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap library">
+    <header class="studio-cover">
+      <div class="cover-copy">
+        <h1>AI 动作<span>灵感库</span></h1>
+        <p>把木刻笔记做成自测闪卡，把一段讨论变成待办。先试试效果，再把喜欢的提示词用在自己的文字上。</p>
+      </div>
+      <img src="../assets/action-studio.webp" width="1280" height="512" alt="" fetchpriority="high">
+    </header>
+    <div class="studio-layout">
+      <section class="action-picker" aria-labelledby="picker-title">
+        <div class="picker-head">
+          <h2 id="picker-title">挑个动作试试</h2>
+          <button class="shuffle" type="button" hidden><span aria-hidden="true">⤨</span> 随机试一个</button>
+        </div>
+        <div class="action-list">
+          <article data-action="cards" data-tone="violet">
+            <details id="demo-cards">
+              <summary>
+                <span class="action-icon" aria-hidden="true">Q</span>
+                <span class="choice-copy"><strong class="action-name">做闪卡</strong><span class="action-purpose">学习笔记变成自测问答</span></span>
+              </summary>
+              <div class="saved-example">
+                <p class="sample-source">制作木刻版画时，先在木板上刻出图案，再给凸起的部分上墨，最后覆纸压印。印出的图像与木板上的图案左右相反。</p>
+                <div class="sample-result"><dl><div><dt>刻好木板后，在哪里上墨？</dt><dd>凸起的部分。</dd></div><div><dt>上墨后怎样把图案印到纸上？</dt><dd>把纸覆在木板上压印。</dd></div><div><dt>印出的图像方向有什么变化？</dt><dd>与木板上的图案左右相反。</dd></div></dl></div>
+              </div>
+              <p class="prompt-text">根据选中文字制作最多三张问答卡。每张只考一个知识点，正面写问题，背面用一句话回答。答案只使用原文提供的信息。</p>
+              <p class="prompt-note">每张卡只考一个知识点，答案限定在原文内，复习时可以回头核对。</p>
+            </details>
+          </article>
+          <article data-action="tasks" data-tone="green">
+            <details id="demo-tasks">
+              <summary>
+                <span class="action-icon" aria-hidden="true">☑</span>
+                <span class="choice-copy"><strong class="action-name">提取待办</strong><span class="action-purpose">把分工整理成清单</span></span>
+              </summary>
+              <div class="saved-example">
+                <p class="sample-source">新版手册下周二上线。小林，你再过一遍截图，小周帮忙收一下反馈。周五你俩把问题汇总一下。</p>
+                <div class="sample-result"><ul><li>小林｜核对新版手册的截图｜期限未明确</li><li>小周｜收集反馈｜期限未明确</li><li>小林、小周｜一起汇总问题｜周五</li></ul></div>
+              </div>
+              <p class="prompt-text">从选中文字中列出待办事项，每项写明任务、负责人和截止时间。原文没有交代的标为「未明确」，保留「周五」这类相对时间。</p>
+              <p class="prompt-note">分别提取任务、负责人和期限。缺失的期限写「未明确」，避免给同事凭空加上截止日。</p>
+              <a class="text-link demo-return" href="../index.html#demo-tasks">回到「提取待办」演示</a>
+            </details>
+          </article>
+          <article data-action="plain" data-tone="apricot">
+            <details id="demo-plain">
+              <summary>
+                <span class="action-icon" aria-hidden="true">…</span>
+                <span class="choice-copy"><strong class="action-name">说人话</strong><span class="action-purpose">用生活例子讲清概念</span></span>
+              </summary>
+              <div class="saved-example">
+                <p class="sample-source">沉没成本指已经付出、无论下一步如何选择都无法收回的成本。</p>
+                <div class="sample-result"><p>有些钱已经花了，接下来怎么选都拿不回来。</p><p>比如买了张不能退的电影票。看到一半觉得无聊，票钱已经花掉，你还能决定剩下的一小时要怎么过。</p></div>
+              </div>
+              <p class="prompt-text">假设读者第一次接触这个话题，用日常用语把整段话重讲一遍，再举一个简短的生活例子帮助理解。</p>
+              <p class="prompt-note">先指定读者是初学者，再要求一个生活例子，让解释落到熟悉的经验上。</p>
+            </details>
+          </article>
+          <article data-action="polish" data-tone="rose">
+            <details id="demo-polish">
+              <summary>
+                <span class="action-icon" aria-hidden="true">✎</span>
+                <span class="choice-copy"><strong class="action-name">润色</strong><span class="action-purpose">让中文草稿读着更顺</span></span>
+              </summary>
+              <div class="saved-example">
+                <p class="sample-source">新版手册下周二上线。小林，你再过一遍截图，小周帮忙收一下反馈。周五你俩把问题汇总一下。</p>
+                <div class="sample-result"><p>新版手册将于下周二上线。请小林核对截图，小周收集反馈，两位在周五一起汇总问题。</p></div>
+              </div>
+              <p class="prompt-text">把选中的中文草稿润色成自然、清楚的一段话。保留原意、语气、人名和日期，只输出润色后的正文。</p>
+              <p class="prompt-note">保留人名、日期和语气，只调整表达。拿到结果后可以直接粘贴。</p>
+              <a class="text-link demo-return" href="../index.html#demo-polish">回到「润色」演示</a>
+            </details>
+          </article>
+          <article data-action="translate" data-tone="blue">
+            <details id="demo-translate">
+              <summary>
+                <span class="action-icon" aria-hidden="true">Aa</span>
+                <span class="choice-copy"><strong class="action-name">翻译</strong><span class="action-purpose">把外文译成自然中文</span></span>
+              </summary>
+              <div class="saved-example">
+                <p class="sample-source" lang="en">Take your time exploring the island. Just remember that the last ferry leaves at 6:40 pm.</p>
+                <div class="sample-result"><p>可以在岛上慢慢逛。记得留意时间，末班渡轮傍晚 6 点 40 分开。</p></div>
+              </div>
+              <p class="prompt-text">把所选外文译成自然的简体中文，保留原文的段落、语气、数字和专有名词。只输出译文。</p>
+              <p class="prompt-note">把语气、专名和段落列为保留项，让译文既读得顺，也能对得上原文。</p>
+            </details>
+          </article>
+          <article data-action="summary" data-tone="violet">
+            <details id="demo-summary">
+              <summary>
+                <span class="action-icon" aria-hidden="true">≡</span>
+                <span class="choice-copy"><strong class="action-name">总结</strong><span class="action-purpose">把长文收进一句话</span></span>
+              </summary>
+              <div class="saved-example">
+                <p class="sample-source">新版手册下周二上线。小林，你再过一遍截图，小周帮忙收一下反馈。周五你俩把问题汇总一下。</p>
+                <div class="sample-result"><p>新版手册下周二上线，小林和小周将在周五汇总截图核对和反馈收集中的问题。</p></div>
+              </div>
+              <p class="prompt-text">先用一句话概括核心结论。原文较长时，再列出最多三个要点。保留关键数字和条件，区分已经确定和仍待确认的事。</p>
+              <p class="prompt-note">先交代结论，再挑关键要点。给要点设上限，短消息也能读出重点。</p>
+              <a class="text-link demo-return" href="../index.html#demo-summary">回到「总结」演示</a>
+            </details>
+          </article>
+          <article data-action="explain" data-tone="blue">
+            <details id="demo-explain">
+              <summary>
+                <span class="action-icon" aria-hidden="true">?</span>
+                <span class="choice-copy"><strong class="action-name">解释</strong><span class="action-purpose">从上下文读懂术语</span></span>
+              </summary>
+              <div class="saved-example">
+                <p class="sample-source">本场演出支持候补。若有观众退票，系统会按登记顺序通知下一位观众。</p>
+                <div class="sample-result"><p>这里的「候补」指票卖完后先登记排队。「按登记顺序通知」说明，有人退票才会轮到下一位，登记后仍要等通知。</p></div>
+              </div>
+              <p class="prompt-text">解释这段话里的关键术语或缩写。先说它在当前语境中的意思，再指出原文中有助于理解它的那句话。上下文不足时，说明还缺什么。</p>
+              <p class="prompt-note">让解释引用原文的线索。遇到信息不足的术语，模型会被要求说明缺的是什么。</p>
+            </details>
+          </article>
+          <article data-action="minutes" data-tone="green">
+            <details id="demo-minutes">
+              <summary>
+                <span class="action-icon" aria-hidden="true">▤</span>
+                <span class="choice-copy"><strong class="action-name">会议纪要</strong><span class="action-purpose">区分决议和待确认事项</span></span>
+              </summary>
+              <div class="saved-example">
+                <p class="sample-source">书展海报今天就用蓝底那版。阿禾周四交印刷稿。有人提了加烫银，印厂还没报价，这个先等等。</p>
+                <div class="sample-result"><dl><div><dt>已确定</dt><dd>书展海报采用蓝底方案。</dd></div><div><dt>待办</dt><dd>阿禾周四提交印刷稿。</dd></div><div><dt>待确认</dt><dd>是否加烫银，等印厂报价后再定。</dd></div></dl></div>
+              </div>
+              <p class="prompt-text">将会议记录整理成讨论要点、已确认的决定、待办和待确认问题。保留分歧，区分建议与决定。每条待办注明负责人和期限，缺失项写「未明确」。</p>
+              <p class="prompt-note">把决议和待确认事项分别写出，像「等报价」这样的提议就不容易被写成已经拍板。</p>
+            </details>
+          </article>
+          <article data-action="message" data-tone="rose">
+            <details id="demo-message">
+              <summary>
+                <span class="action-icon" aria-hidden="true">↗</span>
+                <span class="choice-copy"><strong class="action-name">职场沟通</strong><span class="action-purpose">把零散要点写成消息</span></span>
+              </summary>
+              <div class="saved-example">
+                <p class="sample-source">跟大家说一声，下周三的读书会换二楼。还是七点。线上参加的不用换链接。对了，第一次来的在前台拿名牌。</p>
+                <div class="sample-result"><p>下周三读书会改在二楼，时间还是七点。第一次来的朋友请先到前台领取名牌。线上参加的朋友继续使用原链接就好。</p></div>
+              </div>
+              <p class="prompt-text">把这些草稿和零散要点整理成一条能直接发给同事的消息。先说对方需要知道或处理的事，再交代背景和例外。保留原有语气和确定程度，只输出一版成稿。</p>
+              <p class="prompt-note">先写收件人要做什么，再补背景和例外，最后只留一条可发送的消息。</p>
+            </details>
+          </article>
+          <article data-action="extract" data-tone="apricot">
+            <details id="demo-extract">
+              <summary>
+                <span class="action-icon" aria-hidden="true">⌗</span>
+                <span class="choice-copy"><strong class="action-name">智能提取</strong><span class="action-purpose">从通知里拎出关键字段</span></span>
+              </summary>
+              <div class="saved-example">
+                <p class="sample-source">想来「夜探植物园」的朋友请在 8 月 12 日 18:30 到东门集合，活动约 90 分钟，每人 35 元，记得带手电筒。</p>
+                <div class="sample-result"><dl><div><dt>集合</dt><dd>8 月 12 日 18:30，植物园东门</dd></div><div><dt>时长与费用</dt><dd>约 90 分钟，每人 35 元</dd></div><div><dt>随身物品</dt><dd>手电筒</dd></div></dl></div>
+              </div>
+              <p class="prompt-text">从选中文字中提取有用的字段。多个同类对象按行整理成表格，单个对象用字段列表。保留名称、金额、单位和日期的原值，矛盾之处标为「待核实」。</p>
+              <p class="prompt-note">保留金额、单位和日期原值。只有多个同类对象才使用表格，简短通知用字段列表就够了。</p>
+            </details>
+          </article>
+        </div>
+      </section>
+      <section class="workbench" id="experience" aria-labelledby="active-name" hidden>
+        <div class="bench-heading">
+          <h2 id="active-name" tabindex="-1"></h2>
+          <div class="bench-tools">
+            <a class="pick-again" href="#picker-title">换个动作 ↑</a>
+            <button class="copy-prompt" type="button">复制提示词</button>
+          </div>
+        </div>
+        <div class="original">
+          <h3>示例原文</h3>
+          <blockquote></blockquote>
+        </div>
+        <div class="outcome"></div>
+        <div class="prompt-recipe">
+          <h3>这条提示词怎么写</h3>
+          <p class="active-note"></p>
+          <details class="full-prompt">
+            <summary>查看完整提示词</summary>
+            <p></p>
+          </details>
+          <div class="return-slot"></div>
+        </div>
+      </section>
+    </div>
+    <details class="library-help">
+      <summary>怎样把提示词加到轻译？</summary>
+      <p>在「设置 → AI 动作」点「新建 AI 动作」，取一个名字，粘贴提示词，再点「创建」。下次选中文字并点这个动作，轻译就会用这段提示词处理选区。</p>
+      <p>要调整内置的「翻译」或「润色」，直接点开对应动作编辑 AI 提示词。新建动作时也可以选用轻译自带的「总结」「解释」「会议纪要」「智能提取」和「职场沟通」示例。</p>
+    </details>
+    <span class="visually-hidden" role="status"></span>
+  </main>
+  <footer><div class="wrap footer-inner">
+    <span>轻译 <span lang="en">Qingyi</span></span>
+    <div class="footer-links"><a href="https://github.com/djoldwang/qingyi">GitHub 仓库</a><a href="https://github.com/djoldwang/qingyi/blob/v1.0.4/LICENSE">GPL-3.0 许可</a><a href="#main">回到顶部</a></div>
+  </div></footer>
+</body>
+</html>

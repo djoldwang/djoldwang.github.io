@@ -15,6 +15,7 @@
   <title>轻译 Qingyi · macOS 划词 AI 工具，翻译与润色</title>
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="stylesheet" href="style.css">
+  <script src="action-demo.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
@@ -25,9 +26,11 @@
         <span>轻译</span><span class="wordmark" lang="en">Qingyi</span>
       </a>
       <nav aria-label="主导航">
+        <a href="#main" aria-current="page">首页</a>
         <a href="#features">功能</a>
-        <a href="#download">下载安装</a>
-        <a href="#guide">使用指南</a>
+        <a href="inspiration/index.html">灵感库</a>
+        <a href="#download" aria-label="下载安装">下载<span class="nav-extra">安装</span></a>
+        <a href="#guide" aria-label="使用指南"><span class="nav-extra">使用</span>指南</a>
       </nav>
     </div>
   </header>
@@ -49,6 +52,39 @@
           <img class="toolbar-shot" src="assets/ai-action-popup.png" width="530" height="64" fetchpriority="high" alt="划词动作栏中可以选择翻译、总结、解释或智能提取。">
         </div>
       </figure>
+    </section>
+    <section id="demo" class="action-demo" aria-labelledby="demo-title">
+      <div class="wrap">
+        <h2 id="demo-title">同一段话，试试不同 AI 动作</h2>
+        <div class="demo-card">
+          <div class="demo-source">
+            <p class="demo-label">选中的会议记录</p>
+            <blockquote><mark>新版手册下周二上线。小林，你再过一遍截图，小周帮忙收一下反馈。周五你俩把问题汇总一下。</mark></blockquote>
+          </div>
+          <div class="demo-output">
+            <div class="demo-tabs" role="tablist" aria-label="选择示例动作" hidden></div>
+            <div class="demo-results">
+              <div id="demo-polish" class="demo-panel" data-tab="润色">
+                <h3>润色后的通知</h3>
+                <p>新版手册将于下周二上线。请小林核对截图，小周收集反馈，两位在周五一起汇总问题。</p>
+              </div>
+              <div id="demo-summary" class="demo-panel" data-tab="总结">
+                <h3>一句话总结</h3>
+                <p>新版手册下周二上线，小林和小周将在周五汇总截图核对和反馈收集中的问题。</p>
+              </div>
+              <div id="demo-tasks" class="demo-panel" data-tab="提取待办">
+                <h3>待办清单</h3>
+                <ul>
+                  <li><strong>小林</strong>核对新版手册的截图。</li>
+                  <li><strong>小周</strong>收集反馈。</li>
+                  <li><strong>小林、小周</strong>周五一起汇总问题。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a id="inspiration" class="text-link library-link" href="inspiration/index.html">到 AI 动作灵感库复制提示词 →</a>
+      </div>
     </section>
     <section id="features" class="feature-band" aria-labelledby="feature-title">
       <div class="wrap">
