@@ -45,7 +45,7 @@
           <a class="text-link" href="#walkthrough">观看 38 秒操作演示</a>
           <a class="text-link" href="https://github.com/djoldwang/qingyi">GitHub 源码</a>
         </div>
-        <p class="compatibility" lang="en">DMG <span aria-hidden="true">·</span> Apple Silicon <span aria-hidden="true">·</span> macOS 14+</p>
+        <p class="compatibility" lang="en">Build 112 <span aria-hidden="true">·</span> DMG <span aria-hidden="true">·</span> Apple Silicon <span aria-hidden="true">·</span> macOS 14+</p>
       </div>
       <figure class="hero-stage" aria-label="在外文选区旁选择 AI 动作的示例">
         <div class="source-sample">
@@ -141,24 +141,43 @@
       <div class="download-panel">
         <div class="download-copy">
           <h2 id="download-title">下载轻译 1.0.4</h2>
+          <p>当前构建 <strong>build 112</strong>，更新于 <time datetime="2026-12-02">2026 年 12 月 2 日</time>。版本号保持 1.0.4。</p>
           <p>适用于 Apple Silicon 芯片的 Mac，系统需为 macOS 14 或更高版本。</p>
           <div class="install-links">
             <a class="primary" href="https://github.com/djoldwang/qingyi/releases/download/v1.0.4/qingyi-1.0.4-macOS-arm64.dmg">下载 DMG</a>
             <a class="alt-download" href="https://github.com/djoldwang/qingyi/releases/download/v1.0.4/qingyi-1.0.4-macOS-arm64.zip">下载 ZIP</a>
           </div>
           <div class="release-links">
-            <a href="https://github.com/djoldwang/qingyi/releases/tag/v1.0.4">版本说明</a>
+            <a href="#updates">build 112 更新说明</a>
+            <a href="https://github.com/djoldwang/qingyi/releases/tag/v1.0.4">完整版本说明</a>
+            <a href="https://github.com/djoldwang/qingyi/releases/download/v1.0.4/qingyi-1.0.4-source.zip">下载源码</a>
             <a href="https://github.com/djoldwang/qingyi/releases/download/v1.0.4/SHA256SUMS.txt">SHA-256 校验文件</a>
           </div>
         </div>
         <div class="install-copy">
-          <h3>首次安装</h3>
+          <h3>安装与升级</h3>
           <ol>
-            <li>打开 DMG 或解压 ZIP，将「轻译」拖入「应用程序」。更新已有版本时，先退出轻译，再覆盖原来的应用。</li>
+            <li>更新前先退出轻译。打开 DMG 或解压 ZIP，将「轻译」统一安装到 <code>/Applications/轻译.app</code>，即系统「应用程序」文件夹。</li>
             <li>轻译使用自签名证书，未经 Apple 公证。如系统提示无法验证开发者，请先核对下载来源和校验值，再参阅 <a href="https://support.apple.com/zh-cn/102445">Apple 的打开指引</a>。</li>
             <li>启动轻译后，从菜单栏的「译」打开设置，为划词授予辅助功能权限。使用截图翻译时还需授予屏幕录制权限。</li>
+            <li>如果此前安装在个人目录，迁移后在「设置 → 通用」将「登录 Mac 时启动轻译」先关闭再开启，再删除其他位置的散装轻译 App。源码、ZIP 和 DMG 可保留。</li>
           </ol>
         </div>
+      </div>
+    </section>
+    <section class="wrap guide" id="updates" aria-labelledby="updates-title">
+      <div>
+        <h2 id="updates-title">1.0.4 更新说明</h2>
+        <p class="guide-intro">build 112 · <time datetime="2026-12-02">2026 年 12 月 2 日</time></p>
+      </div>
+      <div class="guide-items">
+        <details open>
+          <summary>build 112 安全更新</summary>
+          <p>开启 Hardened Runtime，继续沿用原 Qingyi 固定签名证书，未增加新的系统权限。</p>
+          <p>复制结果时统一换行，并过滤指定的控制字符、隐形字符、方向控制字符和标签字符。严格过滤也会移除家庭等组合 emoji 的连接符及部分旗帜标签，显示可能改变。</p>
+          <p>正式安装位置统一为 <code>/Applications/轻译.app</code>。迁移后重新登记登录项，并清理其他位置的散装轻译 App。</p>
+          <p>本次构建的 300 项自动化测试全部通过。版本号保持 1.0.4，DMG、安装 ZIP、源码和校验文件均已同步至 build 112。</p>
+        </details>
       </div>
     </section>
     <section class="wrap guide" id="guide" aria-labelledby="guide-title">
